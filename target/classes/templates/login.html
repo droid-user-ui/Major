@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - GameHub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --neon-cyan: #00ffff;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#1a1a2e',
+                        'dark-card': '#16213e',
+                        'neon-blue': '#00bfff',
+                        'neon-purple': '#8a2be2',
+                        'neon-cyan': '#00ffff',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-bg text-gray-200 font-sans">
+<div class="container mx-auto px-4 py-16 flex justify-center items-center">
+    <div class="w-full max-w-md">
+        <form th:action="@{/login}" method="post" class="bg-dark-card shadow-md rounded px-8 pt-6 pb-8 mb-4">
+            <h1 class="text-2xl font-bold text-center text-neon-cyan mb-6">Login</h1>
+            <div th:if="${param.error}" class="bg-red-500 text-white p-3 rounded mb-4">
+                Invalid username or password.
+            </div>
+            <div th:if="${param.logout}" class="bg-green-500 text-white p-3 rounded mb-4">
+                You have been logged out.
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-400 text-sm font-bold mb-2" for="username">
+                    Username
+                </label>
+                <input class="shadow appearance-none border rounded w-full py-2 px-3 bg-gray-800 text-gray-200 leading-tight focus:outline-none focus:ring-2 focus:ring-neon-cyan" id="username" name="username" type="text" placeholder="Username" required>
+            </div>
+            <div class="mb-6">
+                <label class="block text-gray-400 text-sm font-bold mb-2" for="password">
+                    Password
+                </label>
+                <input class="shadow appearance-none border rounded w-full py-2 px-3 bg-gray-800 text-gray-200 mb-3 leading-tight focus:outline-none focus:ring-2 focus:ring-neon-cyan" id="password" name="password" type="password" placeholder="******************" required>
+            </div>
+            <div class="flex items-center justify-between">
+                <button class="bg-neon-purple hover:bg-purple-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline" type="submit">
+                    Sign In
+                </button>
+                <a class="inline-block align-baseline font-bold text-sm text-neon-blue hover:text-blue-800" href="/signup">
+                    Don't have an account?
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+/app/src/main/java/com/example/gamehub/repository/UserRepository.java
+/app/src/main/java/com/example/gamehub/config/DataLoader.java
+/app/src/main/java/com/example/gamehub/repository/GameRepository.java
+/app/src/main/java/com/example/gamehub/controller/BookingController.java
+/app/src/main/java/com/example/gamehub/controller/CafeController.java
+/app/src/main/java/com/example/gamehub/config/SecurityConfig.java
+/app/src/main/java/com/example/gamehub/domain/Game.java
+/app/src/main/java/com/example/gamehub/repository/BookingRepository.java
+/app/src/main/java/com/example/gamehub/GamehubApplication.java
+/app/src/main/java/com/example/gamehub/controller/UserController.java
+/app/src/main/java/com/example/gamehub/domain/User.java
+/app/src/main/java/com/example/gamehub/service/CustomUserDetailsService.java
+/app/src/main/java/com/example/gamehub/domain/Booking.java
+/app/src/main/java/com/example/gamehub/repository/CafeRepository.java
+/app/src/main/java/com/example/gamehub/domain/Cafe.java
