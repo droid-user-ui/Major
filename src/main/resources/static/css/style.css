@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.neon-glow {
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.neon-glow:hover {
+    box-shadow: 0 0 15px theme('colors.neon-cyan'), 0 0 5px theme('colors.neon-blue');
+}
+
+.pixel-outline {
+    position: relative;
+    overflow: hidden;
+}
+
+.pixel-outline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease-in-out;
+    pointer-events: none; /* Allows clicks to pass through */
+    z-index: 1;
+}
+
+.pixel-outline:hover::before {
+    border-color: theme('colors.neon-cyan');
+}
